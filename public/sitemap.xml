@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Pages -->
+  <url>
+    <loc>https://deboxtechnology.com/</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/about</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/technology</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/blog</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/career</loc>
+  </url>
+
+  <!-- Services Pages -->
+  <url>
+    <loc>https://deboxtechnology.com/website-development</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/website-maintenance</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/search-engine-optimization</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/social-media-marketing</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/graphic-design</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/listing-services</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/advertisement</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/software-development</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/app-development</loc>
+  </url>
+  <url>
+    <loc>https://deboxtechnology.com/content-writing</loc>
+  </url>
+
+</urlset>
